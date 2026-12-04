@@ -32,7 +32,7 @@ class hook_callbacks {
             return;
         }
         // The script finds the H5P on the page (and inside Moodle's H5P frames) by itself, and stays hidden without H5P.
-        $PAGE->requires->js(new \moodle_url('/local/viewerforh5p/js/viewer.js', ['v' => get_config('local_viewerforh5p', 'version')]));
+        $PAGE->requires->js_call_amd('local_viewerforh5p/viewer', 'init');
     }
 
     /**

@@ -1,6 +1,6 @@
 # Viewer for H5P (Moodle)
 
-See every question and answer in the H5P on a Moodle page: its type, and which answers are right. For teachers and course builders.
+See every question and answer in the H5P on a Moodle™ page: its type, and which answers are right. For teachers and course builders.
 
 ![Viewer for H5P on a Moodle H5P activity: the panel marks Very dark purple as the right answer](docs/screenshot-teacher.png)
 
@@ -47,3 +47,7 @@ It stores nothing and sends nothing anywhere: it reads the H5P already on the pa
 ---
 
 H5P is a registered trademark of H5P Group. This plugin is independent: it is not made or endorsed by H5P Group. Made by Patrick Kellogg.
+
+## Trademarks
+
+Moodle™ is a registered trademark of Moodle Pty Ltd. This plugin is not affiliated with or endorsed by Moodle Pty Ltd.
