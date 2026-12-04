@@ -34,7 +34,7 @@ Requires Moodle 4.1 or later. Tested on Moodle 4.5.16 (LTS) with PHP 8.2 and MyS
 
 ## Support
 
-Report bugs and ask for features in the [issue tracker](https://github.com/pfkellogg/moodle-viewer-for-h5p/issues).
+Report bugs and ask for features in the [issue tracker](https://github.com/pfkellogg/moodle-local_viewerforh5p/issues).
 
 ## Licence
 
