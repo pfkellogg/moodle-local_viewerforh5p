@@ -30,7 +30,7 @@ Moodle shows H5P inside a frame (`/h5p/embed.php`), and that frame gets each ite
 2. Visit **Site administration → Notifications** to finish.
 3. Open an H5P activity as a teacher: the **H5P** button is in the bottom-right corner.
 
-Requires Moodle 4.1 or later. Tested on Moodle 4.5.16 (LTS) with PHP 8.2 and MySQL 8.4.
+Requires Moodle 4.1 or later. Tested on Moodle 4.5.17 (LTS) with PHP 8.2 and MySQL 8.4.
 
 ## Support
 
